@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Geschichte auf den Punkt</title>
-<meta name="claude:search" content="Lernwebseite für Geschichte in knappen Stichpunkten: Bodin, Bossuet, Hobbes, Bill of Rights, Locke, Montesquieu und Rousseau mit Porträts, dazu Ständeordnung, Grundherrschaft, Lehnswesen, Kleiderordnung und die Verfassung von 1791. Mit Abfragemodus, Zitate-Quiz und typischen Prüfungsfragen. Auch: Lernzettel, Karteikarten, Study guide.">
+<meta name="claude:search" content="Lernwebseite für Geschichte in knappen Stichpunkten, mit einem 5-Minuten-Lernzettel am Anfang: Bodin, Bossuet, Hobbes, Bill of Rights, Locke, Montesquieu und Rousseau mit Porträts, dazu Ständeordnung, Grundherrschaft, Lehnswesen, Kleiderordnung und die Verfassung von 1791. Mit Abfragemodus, Zitate-Quiz und typischen Prüfungsfragen. Auch: Lernzettel, Karteikarten, Study guide.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Grenze+Gotisch:wght@600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#10152a);--ink:light-dark(#171a2b,#eceef8);--soft:light-dark(#555b75,#aeb5d3);--line:light-dark(#cfd4e6,#3a4268);--rose:light-dark(#fbe3dc,#3a2230);--red:light-dark(#b92f1c,#ff8a73);--blue:light-dark(#24429b,#a9bcff);--tint:light-dark(#e9edfb,#1a2244);--hero:light-dark(#24429b,#1c3480)}
@@ -53,12 +53,18 @@ dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;mar
 details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:12px 0;font-weight:700;font-size:18px;min-height:44px}details ul{padding-bottom:14px}details[open] summary{color:var(--blue)}
 .foot{font-size:15px;color:var(--soft);margin-top:28px}
 @media(max-width:820px){.two,.three,dl{grid-template-columns:minmax(0,1fr)}.faces{grid-template-columns:repeat(3,minmax(0,1fr))}.man{grid-template-columns:96px minmax(0,1fr);gap:10px 18px}.man .pic{width:96px;grid-row:1}.none{font-size:19px}.man header{grid-column:2;align-self:center}.say,.pts,.side,.show{grid-column:1/-1}}
+.go{display:inline-block;background:#fff;color:#24429b;font-weight:800;font-size:19px;padding:12px 20px;border-radius:6px;text-decoration:none;margin-bottom:26px}
+.five{list-style:none;padding:0;margin:20px 0 0;max-width:none}.five>li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 28px;padding:18px 0;margin:0;border-top:2px solid var(--ink)}
+.five>li>b{font:600 30px/1 "Grenze Gotisch","Alegreya Sans",serif;color:var(--red)}.five ul{list-style:disc}.five h3{font-size:22px;margin-bottom:4px}
+.who{columns:2;column-gap:40px;max-width:none}.who li{break-inside:avoid}
+@media(max-width:820px){.five>li{grid-template-columns:minmax(0,1fr)}.who{columns:1}}
 </style>
 </head>
 <body>
 <header class="band hero"><div class="in">
 <h1>Geschichte auf den Punkt</h1>
 <p>Freiheit und Gleichheit vom Mittelalter bis 1791. Wer soll die Macht haben?</p>
+<a class="go" href="#kurz">Zum 5-Minuten-Lernzettel</a>
 <div class="faces">
 <a href="#bodin"><i class="pic"><img src="img/bodin.jpg" alt="Porträt von Jean Bodin"></i><span>Bodin, Bossuet<small>Fürst, von Gott</small></span></a>
 <a href="#hobbes"><i class="pic"><img src="img/hobbes.jpg" alt="Porträt von Thomas Hobbes"></i><span>Hobbes<small>Fürst, per Vertrag</small></span></a>
@@ -69,9 +75,42 @@ details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:12px 
 </div>
 <div class="scale"><span>Macht beim Herrscher</span><span>Macht beim Volk</span></div>
 </div></header>
-<nav aria-label="Abschnitte"><a href="#mittelalter">Mittelalter</a><a href="#kleider">Kleiderordnung</a><a href="#denker">Die Denker</a><a href="#quiz">Wer sagt das?</a><a href="#revolution">1789 und 1791</a><a href="#fragen">Prüfungsfragen</a></nav>
+<nav aria-label="Abschnitte"><a href="#kurz">5 Minuten</a><a href="#mittelalter">Mittelalter</a><a href="#kleider">Kleiderordnung</a><a href="#denker">Die Denker</a><a href="#quiz">Wer sagt das?</a><a href="#revolution">1789 und 1791</a><a href="#fragen">Prüfungsfragen</a></nav>
 
 <main>
+<section class="band r" id="kurz"><div class="in">
+<h2>Der 5-Minuten-Lernzettel</h2>
+<p class="lead">Nur das Wichtigste. Pro Minute ein Thema: lesen, wegschauen, aufsagen.</p>
+<ol class="five">
+<li><b>1. Minute</b><div><h3>Stände im Mittelalter</h3><ul>
+<li><b>Klerus</b> betet, <b>Adel</b> kämpft, <b>Bauern</b> arbeiten.</li>
+<li>Die Ordnung gilt als von Gott gewollt. Geburt entscheidet, Gleichheit gibt es nicht.</li>
+<li>Vor dem 11. Jh.: Mönche, Kleriker, Laien.</li></ul></div></li>
+<li><b>2. Minute</b><div><h3>Grundherrschaft und Lehnswesen</h3><ul>
+<li><b>Grundherrschaft (Herr und Bauer):</b> Land und Schutz gegen Abgaben und Frondienst.</li>
+<li><b>Hörige</b> haben einen geliehenen Hof, dürfen aber nicht weg. <b>Leibeigene</b> haben gar keinen Hof.</li>
+<li><b>Lehnswesen (König und Adel):</b> Land oder Amt gegen Treue, Rat und Kriegsdienst.</li>
+<li><b>Personenverbandsstaat:</b> Der Staat beruht auf persönlicher Treue.</li></ul></div></li>
+<li><b>3. Minute</b><div><h3>Die Denker: Wer hat die Macht?</h3><ul class="who">
+<li><b>Bodin:</b> der Fürst, er hat das letzte Wort (Souveränität).</li>
+<li><b>Bossuet:</b> der König, von Gott eingesetzt (Gottesgnadentum).</li>
+<li><b>Hobbes:</b> ein starker Herrscher, per Vertrag, sonst Krieg aller gegen alle.</li>
+<li><b>Bill of Rights:</b> König nur zusammen mit dem Parlament.</li>
+<li><b>Locke:</b> zwei Gewalten, dazu Widerstandsrecht.</li>
+<li><b>Montesquieu:</b> drei Gewalten, nie in einer Hand.</li>
+<li><b>Rousseau:</b> das Volk selbst (Gemeinwille), ohne Gewaltenteilung.</li></ul></div></li>
+<li><b>4. Minute</b><div><h3>Kleiderordnung 1530</h3><ul>
+<li>Das Gesetz schreibt vor, wer was tragen darf.</li>
+<li><b>Zweck:</b> Man soll den Stand sofort erkennen, die Ordnung soll bleiben.</li>
+<li>Juden müssen einen gelben Ring tragen und werden so ausgegrenzt.</li></ul></div></li>
+<li><b>5. Minute</b><div><h3>Französische Revolution</h3><ul>
+<li><b>1789:</b> Sturm auf die Bastille, Erklärung der Menschenrechte: alle frei und gleich geboren.</li>
+<li><b>1791:</b> Verfassung mit drei Gewalten. Der König bleibt, ist aber gebunden (konstitutionelle Monarchie).</li>
+<li><b>Haken:</b> Wählen dürfen nur Männer über 25, die genug Steuern zahlen.</li></ul></div></li>
+</ol>
+<p class="key">Alles in einem Satz: Erst entscheidet die Geburt, dann fordern die Aufklärer gleiche Rechte, und ab 1789 stehen sie im Gesetz, aber noch nicht für jeden.</p>
+</div></section>
+
 <section class="band" id="mittelalter"><div class="in">
 <h2>Mittelalter: Jeder hat seinen festen Platz</h2>
 <p class="lead">Etwa 500 bis 1500. Die Ordnung gilt als von Gott gewollt, Ungleichheit als normal.</p>
