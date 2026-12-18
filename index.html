@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geschichte auf den Punkt</title>
+<meta name="claude:search" content="Lernwebseite für Geschichte in knappen Stichpunkten: Bodin, Bossuet, Hobbes, Bill of Rights, Locke, Montesquieu und Rousseau mit Porträts, dazu Ständeordnung, Grundherrschaft, Lehnswesen, Kleiderordnung und die Verfassung von 1791. Mit Abfragemodus, Zitate-Quiz und typischen Prüfungsfragen. Auch: Lernzettel, Karteikarten, Study guide.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Grenze+Gotisch:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10152a);--ink:light-dark(#171a2b,#eceef8);--soft:light-dark(#555b75,#aeb5d3);--line:light-dark(#cfd4e6,#3a4268);--rose:light-dark(#fbe3dc,#3a2230);--red:light-dark(#b92f1c,#ff8a73);--blue:light-dark(#24429b,#a9bcff);--tint:light-dark(#e9edfb,#1a2244);--hero:light-dark(#24429b,#1c3480)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans",Optima,Candara,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Grenze Gotisch","Alegreya Sans",serif;font-weight:600;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,62px)}h2{font-size:clamp(34px,4.6vw,46px);margin-bottom:10px}
+h3{font-size:26px;line-height:1.15;margin:0;font-weight:800}h4{font-size:19px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:66ch}ul{margin:0;padding-left:1.15em;max-width:62ch}li{margin:5px 0}li::marker{color:var(--red)}
+a{color:inherit}
+.band{padding:clamp(28px,4.5vw,60px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+.hero{background:var(--hero);color:#fff}.hero p{font-size:20px;margin:10px 0 24px}
+.faces{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.faces a{text-decoration:none;font-weight:700;line-height:1.2}
+.pic{display:block;aspect-ratio:1;overflow:hidden;background:#fff}.pic img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.06)}
+.faces span{display:block;margin-top:8px}.faces small{display:block;font-size:14px;font-weight:400}
+.faces a:hover span,.faces a:focus-visible span{text-decoration:underline;text-underline-offset:3px}
+.scale{display:flex;justify-content:space-between;gap:16px;font-weight:800;border-bottom:10px solid;border-image:linear-gradient(90deg,#fff,#ff8a73) 1;padding-bottom:8px;margin-top:22px}.scale span:last-child{text-align:right}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:22px;overflow-x:auto;padding:0 max(5vw,16px);font-weight:700}
+nav a{flex:none;padding:13px 0;text-decoration:none}nav a:hover{color:var(--red)}
+.a{background:var(--tint)}.r{background:var(--rose)}
+.lead{font-size:19px;color:var(--soft);margin-bottom:22px}
+.man{display:grid;grid-template-columns:170px minmax(0,1.35fr) minmax(0,1fr);gap:10px 32px;padding:26px 0;border-top:2px solid var(--ink)}
+.man header{grid-column:2/-1}.man header p{margin:2px 0 0;color:var(--soft)}
+.man .pic{grid-row:1/4;width:170px;align-self:start}
+.say{grid-column:2/-1;font-size:21px;font-weight:700;color:var(--red);margin:0;line-height:1.3}
+.side p{margin:0 0 8px}.side b{color:var(--blue)}
+.none{display:grid;place-items:center;text-align:center;background:var(--hero);color:#fff;font:600 30px/1 "Grenze Gotisch",serif;padding:8px}
+button{font:700 17px/1.2 "Alegreya Sans",sans-serif;min-height:46px;padding:9px 18px;border-radius:6px;border:2px solid var(--blue);background:none;color:var(--blue);cursor:pointer}
+button.full{background:#24429b;border-color:#24429b;color:#fff}
+:focus-visible{outline:3px solid #ff8a73;outline-offset:3px}
+.show{display:none;grid-column:2/-1;width:fit-content}
+.q .man:not(.open) :is(.pts,.side,.say){display:none}.q .man:not(.open) .show{display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 48px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin:18px 0}
+.three>div{border-top:6px solid var(--red);padding-top:10px}
+.key{font-size:20px;font-weight:700;margin:22px 0 0;max-width:none;color:var(--red)}
+.part+.part{margin-top:clamp(36px,5vw,60px)}
+#say{font-size:clamp(22px,3vw,30px);line-height:1.25;font-weight:700;min-height:2.5em;margin:0 0 18px;max-width:34ch}
+#opt{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+#opt .ok{background:#1f6b45;border-color:#1f6b45;color:#fff}#opt .no{background:#b92f1c;border-color:#b92f1c;color:#fff}#opt button:disabled{cursor:default}
+#fb{min-height:3em;margin:0 0 10px;font-size:19px}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;margin:0}dl div{padding:10px 0;border-bottom:1px solid var(--line)}dt{font-weight:800}dd{margin:0}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:12px 0;font-weight:700;font-size:18px;min-height:44px}details ul{padding-bottom:14px}details[open] summary{color:var(--blue)}
+.foot{font-size:15px;color:var(--soft);margin-top:28px}
+@media(max-width:820px){.two,.three,dl{grid-template-columns:minmax(0,1fr)}.faces{grid-template-columns:repeat(3,minmax(0,1fr))}.man{grid-template-columns:96px minmax(0,1fr);gap:10px 18px}.man .pic{width:96px;grid-row:1}.none{font-size:19px}.man header{grid-column:2;align-self:center}.say,.pts,.side,.show{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<h1>Geschichte auf den Punkt</h1>
+<p>Freiheit und Gleichheit vom Mittelalter bis 1791. Wer soll die Macht haben?</p>
+<div class="faces">
+<a href="#bodin"><i class="pic"><img src="img/bodin.jpg" alt="Porträt von Jean Bodin"></i><span>Bodin, Bossuet<small>Fürst, von Gott</small></span></a>
+<a href="#hobbes"><i class="pic"><img src="img/hobbes.jpg" alt="Porträt von Thomas Hobbes"></i><span>Hobbes<small>Fürst, per Vertrag</small></span></a>
+<a href="#bill"><i class="pic"><img src="img/bill.jpg" alt="Urkunde der Bill of Rights"></i><span>Bill of Rights<small>König und Parlament</small></span></a>
+<a href="#locke"><i class="pic"><img src="img/locke.jpg" alt="Porträt von John Locke"></i><span>Locke<small>zwei Gewalten</small></span></a>
+<a href="#montesquieu"><i class="pic"><img src="img/montesquieu.jpg" alt="Porträt von Charles de Montesquieu"></i><span>Montesquieu<small>drei Gewalten</small></span></a>
+<a href="#rousseau"><i class="pic"><img src="img/rousseau.jpg" alt="Porträt von Jean-Jacques Rousseau"></i><span>Rousseau<small>das Volk selbst</small></span></a>
+</div>
+<div class="scale"><span>Macht beim Herrscher</span><span>Macht beim Volk</span></div>
+</div></header>
+<nav aria-label="Abschnitte"><a href="#mittelalter">Mittelalter</a><a href="#kleider">Kleiderordnung</a><a href="#denker">Die Denker</a><a href="#quiz">Wer sagt das?</a><a href="#revolution">1789 und 1791</a><a href="#fragen">Prüfungsfragen</a></nav>
+
+<main>
+<section class="band" id="mittelalter"><div class="in">
+<h2>Mittelalter: Jeder hat seinen festen Platz</h2>
+<p class="lead">Etwa 500 bis 1500. Die Ordnung gilt als von Gott gewollt, Ungleichheit als normal.</p>
+
+<div class="part"><h3>Ständeordnung</h3>
+<div class="three">
+<div><h4>1. Stand: Klerus</h4><ul><li>betet für alle (<i>oratores</i>)</li><li>Bischof, Äbtissin, Domherr</li></ul></div>
+<div><h4>2. Stand: Adel</h4><ul><li>kämpft für alle (<i>bellatores</i>)</li><li>Herzog, Gräfin, Ritter</li></ul></div>
+<div><h4>3. Stand: Bauern</h4><ul><li>arbeitet für alle (<i>laboratores</i>)</li><li>rund 90 Prozent der Menschen</li></ul></div></div>
+<ul><li><b>Vor dem 11. Jh. anders:</b> Mönche, Kleriker, Laien. Damals zählte, wer Gott am nächsten ist.</li>
+<li><b>Ab dem 11. Jh.</b> zählt die Aufgabe für die Gesellschaft.</li>
+<li><b>Ohne Stand:</b> Bettler und Gaukler.</li>
+<li><b>Städte lockern die Ordnung:</b> Wer das Bürgerrecht kauft, kann aufsteigen.</li></ul></div>
+
+<div class="part"><h3>Grundherrschaft: Herr und Bauer</h3>
+<ul style="margin-top:10px"><li><b>Herr gibt:</b> Land, Schutz, Fürsorge.</li><li><b>Bauer gibt:</b> Abgaben (Eier, Getreide) und Frondienst (unbezahlte Arbeit).</li></ul>
+<div class="three">
+<div><h4>Freie Bauern</h4><ul><li>eigenes Land</li><li>dürfen wegziehen</li><li>müssen in den Krieg</li></ul></div>
+<div><h4>Hörige</h4><ul><li>geliehenes Land</li><li>dürfen nicht ohne Erlaubnis weg</li><li>Abgaben und Frondienst</li></ul></div>
+<div><h4>Leibeigene</h4><ul><li>kein Land</li><li>Mägde und Knechte am Fronhof</li><li>am wenigsten frei</li></ul></div></div>
+<p><b>Warum unfrei werden?</b> Kein Kriegsdienst mehr, Schulden, zu kleines Erbe oder Zwang durch Adelige.</p></div>
+
+<div class="part"><h3>Lehnswesen: König und Adel</h3>
+<div class="two" style="margin-top:10px"><ul>
+<li><b>Kette:</b> König → Kronvasallen (Herzöge, Bischöfe) → Untervasallen (Ritter).</li>
+<li><b>Lehnsherr gibt:</b> Lehen (Land oder Amt) und Schutz.</li>
+<li><b>Vasall gibt:</b> Treue, Rat und Kriegsdienst.</li>
+<li><b>Lehnseid:</b> Der Vasall legt seine Hände in die des Herrn.</li></ul><ul>
+<li><b>Personenverbandsstaat:</b> Der Staat hält durch persönliche Treue zusammen, nicht durch Grenzen und Behörden.</li>
+<li><b>Problem:</b> Lehen werden erblich. Die Fürsten werden stärker, der König schwächer.</li></ul></div>
+<p class="key">Merke: Lehnswesen gilt unter den Mächtigen, Grundherrschaft zwischen Herr und Bauer.</p></div>
+</div></section>
+
+<section class="band r" id="kleider"><div class="in">
+<h2>Kleiderordnung 1530: Man soll den Stand sehen</h2>
+<div class="two" style="margin-top:18px"><div><h4>Was drinsteht</h4><ul>
+<li><b>Handwerker:</b> kein Gold, Silber, Samt, keine Seide.</li>
+<li><b>Kaufleute:</b> goldene Ringe ja, Samt nein.</li>
+<li><b>Ratsherren:</b> etwas Samt und Marderpelz.</li>
+<li><b>Juden:</b> müssen einen gelben Ring tragen.</li>
+<li><b>Strafe:</b> Kleidung weg, dazu doppelter Wert als Geldbuße.</li></ul></div>
+<div><h4>Warum und mit welcher Folge</h4><ul>
+<li><b>Absicht:</b> Ordnung sichtbar machen und festigen. Reiche Bürger sollen nicht wie Adelige aussehen.</li>
+<li><b>Unten:</b> Aufstieg lässt sich nicht zeigen.</li>
+<li><b>Oben:</b> Vorrechte bleiben, aber teure Kleidung wird Pflicht fürs Ansehen.</li>
+<li><b>Juden</b> werden per Gesetz ausgegrenzt.</li></ul></div></div>
+</div></section>
+
+<section class="band" id="denker"><div class="in">
+<h2>Die Denker: Wer soll die Macht haben?</h2>
+<p class="lead">Ausgangspunkt sind die Religionskriege. Alle suchen einen Staat, der Frieden und Sicherheit bringt.</p>
+<button id="ask" class="full" aria-pressed="false">Abfragen: Stichpunkte verdecken</button>
+</div></section>
+
+<section class="band a" style="padding-top:36px"><div class="in"><h2>Einer hat alle Macht</h2>
+<article class="man" id="bodin"><i class="pic"><img src="img/bodin.jpg" alt=""></i><header><h3>Jean Bodin</h3><p>„Über den Staat“, 1583</p></header>
+<p class="say">Einer muss das letzte Wort haben: der Fürst.</p>
+<ul class="pts"><li><b>Souveränität</b> heißt höchste, dauernde Gewalt.</li><li>Der Fürst macht Gesetze, ohne jemanden zu fragen.</li><li>Daraus folgt der Rest: Krieg, Frieden, Steuern, Münzen.</li><li>Religion soll er nicht mit Gewalt erzwingen.</li></ul>
+<div class="side"><p><b>Freiheit?</b> Untertanen dürfen nicht mitreden.</p><p><b>Dafür:</b> klar und stabil.</p><p><b>Dagegen:</b> Niemand kontrolliert den Fürsten.</p></div></article>
+<article class="man" id="bossuet"><i class="pic none">Macht von Gott</i><header><h3>Jacques-Bénigne Bossuet</h3><p>„Die Politik nach der Heiligen Schrift“, 1682</p></header>
+<p class="say">Der König hat seine Macht von Gott.</p>
+<ul class="pts"><li>Das nennt man <b>Gottesgnadentum</b>.</li><li>Der König ist heilig und nur Gott Rechenschaft schuldig.</li><li>Das Volk muss gehorchen, ohne zu murren.</li><li>Absolut heißt für ihn nicht willkürlich: Der König soll dem Wohl aller dienen.</li></ul>
+<div class="side"><p><b>Freiheit?</b> Gehorsam geht vor.</p><p><b>Dafür:</b> Ordnung und Einheit.</p><p><b>Dagegen:</b> Gegen einen schlechten König hilft nichts.</p></div></article>
+<article class="man" id="hobbes"><i class="pic"><img src="img/hobbes.jpg" alt=""></i><header><h3>Thomas Hobbes</h3><p>„Leviathan“, 1651</p></header>
+<p class="say">Ohne starken Staat kämpft jeder gegen jeden.</p>
+<ul class="pts"><li><b>Naturzustand:</b> Krieg aller gegen alle, wegen Konkurrenz, Misstrauen und Ruhmsucht.</li><li><b>Gesellschaftsvertrag:</b> Alle geben ihre Macht an einen Herrscher ab, und zwar endgültig.</li><li>Dafür sorgt er für Frieden und Schutz.</li><li><b>Leviathan</b> ist ein Seeungeheuer, das Bild für den allmächtigen Staat.</li></ul>
+<div class="side"><p><b>Freiheit?</b> Wird gegen Sicherheit getauscht.</p><p><b>Dafür:</b> beendet Gewalt.</p><p><b>Dagegen:</b> Der Vertrag lässt sich nicht kündigen.</p></div></article>
+</div></section>
+
+<section class="band"><div class="in"><h2>Die Macht wird geteilt</h2>
+<article class="man" id="bill"><i class="pic"><img src="img/bill.jpg" alt=""></i><header><h3>Bill of Rights</h3><p>England, 1689. Ein Gesetz, keine Person.</p></header>
+<p class="say">Der König darf nicht mehr ohne das Parlament.</p>
+<ul class="pts"><li><b>Anlass:</b> König Jakob II. wird vertrieben, Wilhelm von Oranien folgt.</li><li><b>Nur mit Parlament:</b> Steuern, Heer im Frieden, Gesetze aussetzen.</li><li><b>Parlament:</b> freie Wahlen, freie Rede, regelmäßige Sitzungen.</li></ul>
+<div class="side"><p><b>Freiheit?</b> Mehr Rechte, vor allem für das Parlament.</p><p><b>Dafür:</b> Der König wird kontrolliert.</p><p><b>Dagegen:</b> Noch keine Demokratie, nur wenige dürfen wählen.</p></div></article>
+<article class="man" id="locke"><i class="pic"><img src="img/locke.jpg" alt=""></i><header><h3>John Locke</h3><p>„Zwei Abhandlungen über die Regierung“, 1690</p></header>
+<p class="say">Der Staat ist da, um Leben, Freiheit und Eigentum zu schützen.</p>
+<ul class="pts"><li>Alle Menschen sind <b>von Natur aus frei und gleich</b>.</li><li>Per Vertrag geben sie Macht an den Staat ab, aber nur begrenzt.</li><li><b>Zwei Gewalten:</b> Legislative (macht Gesetze) und Exekutive (führt sie aus).</li><li>Auch wer Gesetze macht, muss sie befolgen.</li><li><b>Widerstandsrecht:</b> Missbraucht der Staat die Macht, darf das Volk ihn ablösen.</li></ul>
+<div class="side"><p><b>Freiheit?</b> Ist angeboren, der Staat muss sie schützen.</p><p><b>Dafür:</b> schützt vor Willkür.</p><p><b>Dagegen:</b> Gerichte sind noch keine eigene Gewalt.</p></div></article>
+<article class="man" id="montesquieu"><i class="pic"><img src="img/montesquieu.jpg" alt=""></i><header><h3>Charles de Montesquieu</h3><p>„Der Geist der Gesetze“, 1748</p></header>
+<p class="say">Nie alle Macht in einer Hand, sonst gibt es keine Freiheit.</p>
+<ul class="pts"><li><b>Legislative:</b> macht Gesetze.</li><li><b>Exekutive:</b> führt sie aus.</li><li><b>Judikative:</b> spricht Recht.</li><li>Er baut auf Locke auf und macht aus zwei Gewalten drei.</li></ul>
+<div class="side"><p><b>Freiheit?</b> Gibt es nur, wenn die Macht geteilt ist.</p><p><b>Dafür:</b> Vorbild für heutige Demokratien.</p><p><b>Dagegen:</b> Entscheidungen dauern länger.</p></div></article>
+</div></section>
+
+<section class="band r"><div class="in"><h2>Das Volk hat die Macht</h2>
+<article class="man" id="rousseau"><i class="pic"><img src="img/rousseau.jpg" alt=""></i><header><h3>Jean-Jacques Rousseau</h3><p>„Du contrat social“ (Der Gesellschaftsvertrag), 1762</p></header>
+<p class="say">Das Volk regiert sich selbst.</p>
+<ul class="pts"><li><b>Gesellschaftsvertrag:</b> Alle schließen sich zu einer Gemeinschaft zusammen. Die Macht bleibt beim Volk.</li><li><b>Gemeinwille:</b> Was gut für alle ist, nicht die Summe einzelner Wünsche.</li><li><b>Republik mit direkter Demokratie</b>, Vorbild ist Athen.</li><li>Keine Gewaltenteilung, keine Parteien: Der Gemeinwille ist unteilbar.</li></ul>
+<div class="side"><p><b>Freiheit?</b> Heißt mitbestimmen. Alle Bürger sind gleich.</p><p><b>Dafür:</b> Volk entscheidet, Gemeinwohl zählt.</p><p><b>Dagegen:</b> Wer anders denkt, kann übergangen werden.</p></div></article>
+<h3 style="margin-top:20px">Nicht verwechseln</h3>
+<div class="three">
+<div><h4>Bossuet und Hobbes</h4><p>Beide wollen einen absoluten Herrscher. Bei Bossuet kommt die Macht von Gott, bei Hobbes vom Volk.</p></div>
+<div><h4>Hobbes und Rousseau</h4><p>Beide haben einen Vertrag. Bei Hobbes gibt das Volk die Macht ab, bei Rousseau behält es sie.</p></div>
+<div><h4>Locke und Montesquieu</h4><p>Beide teilen die Macht. Locke in zwei Gewalten, Montesquieu in drei.</p></div></div>
+</div></section>
+
+<section class="band a" id="quiz"><div class="in">
+<h2>Wer sagt das?</h2>
+<p class="lead" id="cnt">Aussage 1 von 10</p>
+<p id="say"></p><div id="opt"></div><p id="fb" aria-live="polite"></p>
+<button id="nx" class="full">Weiter</button>
+</div></section>
+
+<section class="band" id="revolution"><div class="in">
+<h2>1789 und 1791: Aus Ideen werden Gesetze</h2>
+<div class="two" style="margin-top:18px"><div><h4>Was passiert</h4><ul>
+<li><b>14. Juli 1789:</b> Sturm auf die Bastille.</li>
+<li><b>August 1789:</b> Erklärung der Menschenrechte. Alle sind von Geburt frei und gleich an Rechten.</li>
+<li><b>September 1791:</b> Der König nimmt die Verfassung an.</li>
+<li><b>Folge:</b> Auch anderswo in Europa müssen Herrscher Macht abgeben.</li></ul></div>
+<div><h4>Verfassung von 1791</h4><ul>
+<li><b>Exekutive:</b> König und Minister. Der König kann Gesetze nur aufschieben.</li>
+<li><b>Legislative:</b> Nationalversammlung, 745 Abgeordnete.</li>
+<li><b>Judikative:</b> gewählte Richter.</li>
+<li><b>Wählen dürfen nur</b> Männer über 25, die genug Steuern zahlen.</li>
+<li><b>Ausgeschlossen:</b> Frauen, Jüngere, alle ohne Steuerleistung.</li></ul></div></div>
+<p class="key">Merke: Vor dem Gesetz gleich, beim Wählen nicht.</p>
+<h3 style="margin:40px 0 8px">Begriffe in einem Satz</h3>
+<dl>
+<div><dt>Absolutismus</dt><dd>Der Herrscher steht über den Gesetzen.</dd></div>
+<div><dt>Konstitutionelle Monarchie</dt><dd>Der König ist an eine Verfassung gebunden.</dd></div>
+<div><dt>Volkssouveränität</dt><dd>Alle Macht geht vom Volk aus.</dd></div>
+<div><dt>Zensuswahlrecht</dt><dd>Wählen darf nur, wer genug Steuern zahlt.</dd></div>
+<div><dt>Suspensives Veto</dt><dd>Der König kann ein Gesetz verzögern, aber nicht verhindern.</dd></div>
+<div><dt>Indirekte Wahl</dt><dd>Bürger wählen Wahlmänner, diese wählen die Abgeordneten.</dd></div>
+<div><dt>Ministerialen</dt><dd>Früher unfreie Dienstleute, die in den niederen Adel aufsteigen.</dd></div>
+<div><dt>Investiturstreit</dt><dd>Papst und Kaiser streiten, wer Bischöfe einsetzen darf.</dd></div>
+</dl>
+</div></section>
+
+<section class="band a" id="fragen"><div class="in">
+<h2>Typische Prüfungsfragen</h2>
+<p class="lead">Erst selbst antworten, dann aufklappen. Bei „Beurteilen“ immer: dafür, dagegen, eigenes Fazit.</p>
+<details><summary>Erkläre das Lehnswesen und den Personenverbandsstaat.</summary><ul><li>König verleiht Land und Ämter an Vasallen, diese geben weiter.</li><li>Gegenleistung: Treue, Rat, Kriegsdienst. Der Herr schuldet Schutz.</li><li>Der Staat besteht aus persönlichen Treuebindungen, deshalb der Name.</li></ul></details>
+<details><summary>Vergleiche die Stände im Früh- und im Hochmittelalter.</summary><ul><li>Früh: Mönche, Kleriker, Laien. Maßstab ist die Nähe zu Gott.</li><li>Hoch: Klerus, Adel, Bauern. Maßstab ist die Aufgabe.</li><li>Gleich bleibt: drei Stände, von Gott gewollt.</li></ul></details>
+<details><summary>Wie geht es einem Hörigen im Vergleich zu freien Bauern und Leibeigenen?</summary><ul><li>Besser als Leibeigene: eigener Hof zur Nutzung.</li><li>Schlechter als Freie: darf nicht weg, zahlt Abgaben, leistet Frondienst.</li><li>Vorteil gegenüber Freien: Schutz und kein Kriegsdienst.</li></ul></details>
+<details><summary>Wie begründen Bodin, Bossuet und Hobbes die absolute Macht? Beurteile.</summary><ul><li>Bodin: Einer muss das letzte Wort haben. Bossuet: Gott will es so. Hobbes: Das Volk hat es per Vertrag beschlossen.</li><li>Dafür: Sicherheit und Ordnung nach langen Kriegen.</li><li>Dagegen: keine Kontrolle, keine Mitsprache, Gefahr von Missbrauch.</li><li>Mögliches Fazit: kurzfristig stabil, auf Dauer ist geteilte Macht sicherer.</li></ul></details>
+<details><summary>Vergleiche Hobbes und Rousseau.</summary><ul><li>Gleich: Ohne Staat herrscht Chaos, ein Vertrag löst das.</li><li>Hobbes: Macht geht an einen Herrscher, Ziel ist Sicherheit.</li><li>Rousseau: Macht bleibt beim Volk, Ziel ist das Gemeinwohl.</li></ul></details>
+<details><summary>Welche Denker passen zur Ständepyramide, welche zur Karikatur mit dem Bauern, der Klerus und Adel trägt?</summary><ul><li>Pyramide: Bodin, Bossuet, Hobbes.</li><li>Karikatur: Bill of Rights, Locke, Montesquieu, Rousseau.</li></ul></details>
+<details><summary>Wie demokratisch war die Verfassung von 1791?</summary><ul><li>Dafür: drei Gewalten wie bei Montesquieu, gewähltes Parlament, begrenzter König.</li><li>Dagegen: Wahl nur nach Steuern, keine Frauen, Veto des Königs.</li><li>Fazit: ein großer Fortschritt, aber keine volle Demokratie.</li></ul></details>
+<details><summary>Falls doch gefragt: Vergleich mit Athen</summary><ul><li>Mittelalter und Athen: In beiden sind die meisten ausgeschlossen. In Athen bestimmen aber die Bürger selbst, im Mittelalter König, Adel und Kirche.</li><li>1791 und Athen: Athen ist direkter (Bürger entscheiden selbst), 1791 hat Gewaltenteilung.</li><li>Ausgeschlossen in Athen: Frauen, Sklaven und Metöken (Fremde).</li></ul></details>
+<p class="foot">Grundlage: Arbeitsblätter und Präsentationen aus dem Geschichtsunterricht der 13. Klasse und ein Lernzettel aus der Klasse. Die Aussagen im Quiz sind sinngemäß formuliert, keine wörtlichen Zitate. Die Antworten sind Vorschläge, keine offizielle Musterlösung.</p>
+</div></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+document.querySelectorAll('.man').forEach(m=>{const b=document.createElement('button');b.className='show';b.textContent='Aufdecken';b.onclick=()=>m.classList.add('open');m.append(b)});
+$('ask').onclick=()=>{const q=document.body.classList.toggle('q');document.querySelectorAll('.man').forEach(m=>m.classList.remove('open'));$('ask').setAttribute('aria-pressed',q);$('ask').textContent=q?'Alle Stichpunkte wieder zeigen':'Abfragen: Stichpunkte verdecken'};
+const N=['Bodin','Bossuet','Hobbes','Bill of Rights','Locke','Montesquieu','Rousseau'];
+const Q=[['Ohne Staat führt jeder Krieg gegen jeden.',2,'Das ist sein Naturzustand. Der Ausweg ist der Vertrag mit einem starken Herrscher.'],
+['Die Person des Königs ist heilig. Er schuldet nur Gott Rechenschaft.',1,'Stichwort Gottesgnadentum.'],
+['Drei Gewalten, niemals in einer Hand.',5,'Legislative, Exekutive, Judikative.'],
+['Der König darf ohne das Parlament keine Steuern erheben.',3,'England, 1689.'],
+['Was zählt, ist der Gemeinwille. Das Volk entscheidet selbst.',6,'Direkte Demokratie, ohne Parteien und ohne Gewaltenteilung.'],
+['Wenn die Regierung ihr Vertrauen missbraucht, darf das Volk Widerstand leisten.',4,'Stichwort Widerstandsrecht.'],
+['Souverän ist, wer Gesetze macht, ohne dass jemand zustimmen muss.',0,'Er prägt den Begriff der Souveränität.'],
+['Alle geben ihre Macht endgültig an einen Herrscher ab.',2,'Bei Rousseau würde das Volk die Macht behalten.'],
+['Der Staat soll Leben, Freiheit und Eigentum schützen.',4,'Diese Rechte hat jeder von Natur aus.'],
+['Parteien schaden, weil jeder Bürger nur seine eigene Stimme vertreten soll.',6,'So bleibt der Gemeinwille unverfälscht.']];
+let i=0,ok=0;
+const show=()=>{$('fb').textContent='';$('nx').style.visibility='hidden';
+if(i>=Q.length){$('cnt').textContent='Fertig';$('say').textContent=`${ok} von ${Q.length} richtig.`;$('opt').innerHTML='';$('fb').textContent=ok>7?'Sitzt. Weiter zu 1789.':'Schau dir die Denker noch einmal an und versuch es dann erneut.';$('nx').textContent='Noch einmal';$('nx').style.visibility='visible';return}
+$('cnt').textContent=`Aussage ${i+1} von ${Q.length}`;$('say').textContent=Q[i][0];$('nx').textContent='Weiter';
+$('opt').innerHTML=N.map((n,k)=>`<button data-k="${k}">${n}</button>`).join('')};
+$('opt').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const k=+b.dataset.k,r=Q[i][1],B=[...$('opt').children];B.forEach(x=>x.disabled=true);B[r].className='ok';if(k===r)ok++;else b.className='no';$('fb').textContent=(k===r?'Richtig. ':`Nicht ganz, es ist ${N[r]}. `)+Q[i][2];$('nx').style.visibility='visible'};
+$('nx').onclick=()=>{if(i>=Q.length){i=0;ok=0}else i++;show()};
+show();
+}
+</script>
+</body>
+</html>
